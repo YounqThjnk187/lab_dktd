@@ -1,0 +1,54 @@
+{
+  "coef": [
+    -66.8344,
+    -11.4328,
+    -10.3969,
+    317.401,
+    -1095.06,
+    54.2664,
+    -5.91437,
+    -75.858,
+    181.424,
+    -4206.62,
+    923.745,
+    4.19196
+  ],
+  "coef_simple": [
+    0,
+    -696.948,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    774.476,
+    0,
+    0,
+    0
+  ],
+  "order_pan": [
+    "1",
+    "ePan",
+    "eTilt",
+    "ePan^3",
+    "ePan*s",
+    "s"
+  ],
+  "order_tilt": [
+    "1",
+    "ePan",
+    "eTilt",
+    "eTilt^3",
+    "eTilt*s",
+    "s"
+  ],
+  "unit": "us",
+  "test_scenes": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "data_source": "source=SIMULATED_LDR_ON_ESP32; cmd=DAQ; logged_at=2026-12-28 20:33:41; board=ESP32 DevKit V1"
+}
